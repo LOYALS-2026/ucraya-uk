@@ -43,3 +43,9 @@ One line per row of the weekly batch (one session a week, Monday): date | day | 
 2026-11-23 | day 27 | ielts-retake-or-more-lessons-before-your-cas-deadline | published
 2026-11-23 | day 28 | ielts-life-skills-or-trinity-for-a-partner-visa-test | published
 2026-11-23 | day 95 | home-office-translation-rules-what-the-page-must-show | published
+2026-11-30 | day 29 | which-b2-english-test-for-a-skilled-worker-visa | published
+2026-11-30 | day 30 | interview-in-seven-days-is-a-tutor-lesson-worth-booking | published
+2026-11-30 | day 31 | how-many-b1-lessons-before-your-test-date | published
+2026-11-30 | day 32 | how-to-choose-an-oet-tutor-who-explains-your-mistakes | published
+2026-11-30 | day 33 | online-english-lesson-prices-uk-an-honest-estimate | published
+2026-11-30 | day 96 | bulgarian-diploma-for-a-uk-university-translation-steps | published
