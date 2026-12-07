@@ -49,3 +49,9 @@ One line per row of the weekly batch (one session a week, Monday): date | day | 
 2026-11-30 | day 32 | how-to-choose-an-oet-tutor-who-explains-your-mistakes | published
 2026-11-30 | day 33 | online-english-lesson-prices-uk-an-honest-estimate | published
 2026-11-30 | day 96 | bulgarian-diploma-for-a-uk-university-translation-steps | published
+2026-12-07 | day 34 | b1-preparation-in-a-group-or-one-to-one | published
+2026-12-07 | day 35 | oet-group-class-or-private-lessons-for-a-resit | published
+2026-12-07 | day 36 | preparing-online-for-ielts-for-ukvi-with-a-close-offer-date | published
+2026-12-07 | day 37 | private-or-small-group-english-lessons-for-school-children | published
+2026-12-07 | day 38 | a2-english-for-the-first-partner-visa-extension | published
+2026-12-07 | day 97 | nmc-registration-from-bulgaria-translating-your-documents | published
