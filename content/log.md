@@ -55,3 +55,10 @@ One line per row of the weekly batch (one session a week, Monday): date | day | 
 2026-12-07 | day 37 | private-or-small-group-english-lessons-for-school-children | published
 2026-12-07 | day 38 | a2-english-for-the-first-partner-visa-extension | published
 2026-12-07 | day 97 | nmc-registration-from-bulgaria-translating-your-documents | published
+2026-12-21 | day 39 | how-long-to-get-from-b1-to-b2-english-before-your-visa | published
+2026-12-21 | day 40 | care-job-interview-english-questions-to-rehearse | published
+2026-12-21 | day 41 | b1-speaking-practice-when-you-freeze-under-pressure | published
+2026-12-21 | day 42 | oet-listening-part-a-catching-the-details-you-miss | published
+2026-12-21 | day 43 | practise-between-english-lessons-without-an-app | published
+2026-12-21 | day 44 | your-first-ielts-tutor-session-with-an-offer-deadline | published
+2026-12-21 | day 45 | b1-practice-apps-or-a-tutor-where-does-feedback-matter | published
