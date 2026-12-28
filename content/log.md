@@ -62,3 +62,10 @@ One line per row of the weekly batch (one session a week, Monday): date | day | 
 2026-12-21 | day 43 | practise-between-english-lessons-without-an-app | published
 2026-12-21 | day 44 | your-first-ielts-tutor-session-with-an-offer-deadline | published
 2026-12-21 | day 45 | b1-practice-apps-or-a-tutor-where-does-feedback-matter | published
+2026-12-28 | day 46 | what-an-oet-preparation-package-should-include-and-cost | published
+2026-12-28 | day 47 | starting-a1-english-from-zero-your-first-four-weeks | published
+2026-12-28 | day 48 | a-24-hour-exam-preparation-plan-for-a-b2-test | published
+2026-12-28 | day 49 | what-happens-in-a-mock-interview-lesson-with-a-tutor | published
+2026-12-28 | day 50 | child-misreads-homework-instructions-what-a-parent-can-do | published
+2026-12-28 | day 51 | who-does-not-need-a-b1-test-age-nationality-degree | published
+2026-12-28 | day 52 | practising-nursing-english-without-patient-details | published
